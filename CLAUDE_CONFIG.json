@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "week17-spring-mcp": {
+      "command": "/Users/vikasbharti/Documents/ai-engineering-workspace/week17MCPLabExercise/gradlew",
+      "args": [
+        "bootRun",
+        "-q"
+      ],
+      "cwd": "/Users/vikasbharti/Documents/ai-engineering-workspace/week17MCPLabExercise"
+    }
+  }
+}
